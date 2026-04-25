@@ -43,7 +43,7 @@ def move_no(event):
 
 yes_button = tk.Button(
     root,
-    text="yes, i wanna be your friend",
+    text="yes",
     bg="green",
     font=("Arial", 12),
     command=accept
