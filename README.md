@@ -5,7 +5,7 @@ It was created for fun, creativity, and sharing affection through code.
 
 ##  Features
 - Friendly message: *“Do you wanna be my friend?”*
-- **Yes button** → shows a greeting, a big emoji, and Instagram handle.
+- **Yes button** → shows a greeting, a big emoji.
 - **No button** → playfully escapes when hovered, moving to random positions.
 - Custom background color and styled labels for a cheerful look.
 
