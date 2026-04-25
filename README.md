@@ -9,6 +9,9 @@ It was created for fun, creativity, and sharing affection through code.
 - **No button** → playfully escapes when hovered, moving to random positions.
 - Custom background color and styled labels for a cheerful look.
 
+  ##  Follow me
+Follow me on Instagram: **[@melezzzio](https://instagram.com/melezzzio)**
+
 ##  Run locally
 1. Clone the repository:
    ```bash
